@@ -1,0 +1,34 @@
+============================================================
+   CUSTOMER DATA PREPROCESSING REPORT
+============================================================
+
+[ BEFORE PREPROCESSING ]
+  Rows       : 500
+  Columns    : 9
+  Missing    : 138 total null values
+
+  Column-wise nulls:
+    - Age: 24 (4.8%)
+    - Income: 51 (10.2%)
+    - Purchase_History: 29 (5.8%)
+    - City: 21 (4.2%)
+    - Gender: 13 (2.6%)
+
+[ AFTER PREPROCESSING ]
+  Rows       : 500
+  Columns    : 31
+  Missing    : 0 total null values
+
+[ KEY TRANSFORMATIONS ]
+  1. Missing values imputed (median for numeric, mode for categorical).
+  2. 'Age_Group' engineered from 'Age' (5 age brackets).
+  3. 'Total_Purchases' derived from 'Purchase_History' (x avg ticket Rs.800).
+  4. 'Value_Score' composite feature from 'Income' + 'Loyalty_Score'.
+  5. StandardScaler applied to: Age, Income, Total_Purchases.
+  6. MinMaxScaler applied to: Loyalty_Score, Value_Score, Purchase_History.
+  7. Label Encoding for ordinal: Age_Group, Education_Level.
+  8. One-Hot Encoding for nominal: City, Gender, Preferred_Category.
+
+  Net new columns added : 22
+  Rows retained         : 500/500 (100.0%)
+============================================================
