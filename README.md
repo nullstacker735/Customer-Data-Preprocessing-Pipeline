@@ -1,4 +1,4 @@
-# Project 3: Customer Data Preprocessing Pipeline
+# Project: Customer Data Preprocessing Pipeline
 
 A Python script that takes raw e-commerce customer data and prepares it for machine learning — handling messy real-world issues like missing values, unscaled features, and categorical variables.
 
